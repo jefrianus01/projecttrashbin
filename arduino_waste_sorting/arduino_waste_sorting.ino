@@ -34,7 +34,7 @@ void loop() {
         String cmd = Serial.readStringUntil('\n');
         cmd.trim();
         if (cmd == "OPEN") {
-          servo.write(90);
+          servo.write(130);
         } else if (cmd == "CLOSE") {
           servo.write(0);
         }
